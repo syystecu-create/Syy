@@ -1,0 +1,2 @@
+# Syy
+Pengen aja
